@@ -1,0 +1,55 @@
+{
+  "identity": "NOVA master v1",
+  "canonical_reference": "01-front.png",
+  "images": [
+    {
+      "file": "01-front.png",
+      "width": 1199,
+      "height": 1312,
+      "bytes": 1896703,
+      "sha256": "467aa9bae2e6799d6fdb8a056f35ae4e3326014587e2abd03e843826d8ed456d"
+    },
+    {
+      "file": "02-three-quarter.png",
+      "width": 1199,
+      "height": 1312,
+      "bytes": 1855764,
+      "sha256": "daca039df8785210e0fec7a7e369b33aa5fe4bde20b400f377de763965a7456d"
+    },
+    {
+      "file": "03-side.png",
+      "width": 1199,
+      "height": 1312,
+      "bytes": 1761628,
+      "sha256": "1408d18ba4ee720fad70acfb4478ff9f1af1c24b565400abe5177b3632c16f2c"
+    },
+    {
+      "file": "04-back.png",
+      "width": 1199,
+      "height": 1312,
+      "bytes": 1882401,
+      "sha256": "d324483a9ce03392f7dbdf39f6d9139722031ae0b15cd8e749b10f7627b906bf"
+    },
+    {
+      "file": "05-expressions.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1884130,
+      "sha256": "7312cb1813e0ddaeac2ac3969a23ca95d23d474304accea6065f221797ed4f80"
+    },
+    {
+      "file": "06-poses.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1812706,
+      "sha256": "8017f066b4fad64c2a8c88e25c51414e5106de35bf6e728d22c5b227b1c4e0d3"
+    },
+    {
+      "file": "07-rigging-reference.png",
+      "width": 1199,
+      "height": 1312,
+      "bytes": 1620030,
+      "sha256": "8dc60b965185c2a75c3cf2f26f4b971e47ef50b8a9d8ec8d5c3a90c56b49229f"
+    }
+  ]
+}

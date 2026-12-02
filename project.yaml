@@ -1,0 +1,31 @@
+schema_version: 1
+project:
+  name: nova
+  platform: [android, ios, web]
+flutter:
+  state_management: provider
+  architecture: [feature-based]
+  networking: []
+  routing: go-router
+  storage: [hive]
+  authentication: [firebase-auth]
+  backend: [firebase]
+  ui: [adaptive-layout, accessibility, forms]
+testing:
+  levels: [unit, widget]
+  release_channels: []
+deployment:
+  targets: []
+  distribution: []
+workflow_versions:
+  flutter.state-management.provider: 0.1.0
+  flutter.architecture.feature-based: 0.1.0
+  flutter.routing.go-router: 0.1.0
+  flutter.storage.hive: 0.1.0
+  flutter.ui.adaptive-layout: 0.1.0
+  flutter.ui.accessibility: 0.1.0
+  flutter.ui.forms: 0.1.0
+  flutter.testing.unit: 0.2.0
+  flutter.testing.widget: 0.1.0
+  flutter.authentication.firebase-auth: 0.1.0
+  flutter.backend.firebase: 0.1.0

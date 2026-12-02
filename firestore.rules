@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid && request.auth.token.email_verified == true;
+    }
+    // Personal snapshots are untrusted backup data, never authoritative rewards.
+    match /users/{uid}/backups/main {
+      allow read: if owner(uid);
+      allow create: if owner(uid) && validBackup() && request.resource.data.revision == 1;
+      allow update: if owner(uid) && validBackup() && request.resource.data.revision == resource.data.revision + 1;
+      function validBackup() {
+        return request.resource.data.keys().hasAll(['schemaVersion', 'payload', 'revision', 'updatedAt'])
+          && request.resource.data.keys().hasOnly(['schemaVersion', 'payload', 'revision', 'updatedAt'])
+          && request.resource.data.schemaVersion == 1
+          && request.resource.data.payload is string
+          && request.resource.data.payload.size() <= 450000
+          && request.resource.data.revision is int
+          && request.resource.data.updatedAt == request.time;
+      }
+    }
+    // Progress summaries, rewards, unlocks and all unimplemented paths are denied.
+    match /{document=**} { allow read, write: if false; }
+  }
+}

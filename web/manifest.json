@@ -1,0 +1,19 @@
+{
+  "name": "NOVA \u2014 Your Personal Universe",
+  "short_name": "NOVA",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#080B16",
+  "theme_color": "#080B16",
+  "description": "Small steps. Infinite possibilities. Your personal focus and growth companion.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "nova-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
